@@ -12,7 +12,6 @@ It enables efficient handling of structured sales data with **full-text search, 
 | Frontend | React, React Router, Axios |
 | Backend | Node.js, Express.js |
 | Database | MySQL |
-| Deployment | Backend - Render • Database - Railway • Frontend - Vercel |
 | Others | REST APIs, CORS, Environment Variables |
 
 ---
