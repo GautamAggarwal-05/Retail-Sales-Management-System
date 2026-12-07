@@ -1,7 +1,7 @@
 # Retail Sales Management System — TruEstate SDE Intern Assignment
 
 ## 📌 Overview
-This project is a full-stack Retail Sales Management System developed as part of the TruEstate SDE Intern assignment.  
+This project is a full-stack Retail Sales Management System.
 It enables efficient handling of structured sales data with **full-text search, multi-select filtering, sorting, and pagination**, providing a professional and scalable user experience aligned with industry engineering practices.
 
 ---
