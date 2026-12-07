@@ -1,4 +1,4 @@
-# Retail Sales Management System — TruEstate SDE Intern Assignment
+# Retail Sales Management System — TruEstate SDE  Assignment
 
 ## 📌 Overview
 This project is a full-stack Retail Sales Management System.
